@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zara Embanacido – BSIT Student Portfolio" />
+  <title>Zara Embanacido | Portfolio</title>
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS Library for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="animated-bg">
+  <div class="bg-image-layer"></div>
+  <div class="bg-gradient-overlay"></div>
+  <div class="bg-particles"></div>
+  <div class="bg-float-elements">
+    <div class="float-element element-1"></div>
+    <div class="float-element element-2"></div>
+    <div class="float-element element-3"></div>
+    <div class="float-element element-4"></div>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="custom-cursor"></div>
+
+<!-- ========== NAVIGATION ========== -->
+<nav>
+  <div class="nav-logo">Zara<span class="accent-dot">.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#" data-page="home" class="active">Home</a></li>
+    <li><a href="#" data-page="about">About</a></li>
+    <li><a href="#" data-page="projects">Projects</a></li>
+    <li><a href="#" data-page="contact">Contact</a></li>
+    <li><a href="#" data-page="it-video">IT Video</a></li>
+    <li><a href="#" data-page="login" class="nav-btn">Login</a></li>
+    <li>
+      <button id="theme-btn" class="theme-toggle" title="Toggle theme">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+    </li>
+  </ul>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+<!-- ========== HOME PAGE ========== -->
+<main id="home" class="page active">
+  <section id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+          <div class="hero-tag">
+            <i class="fa-solid fa-circle-dot fa-pulse"></i> 
+            Available for Projects
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Zara Embanacido</span><br>
+            Junior Web Developer
+          </h1>
+          <p class="hero-sub">
+            A passionate BSIT student from Our Lady of Sacred Heart College Guimba building clean, interactive, and accessible web experiences.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary" onclick="showPage('projects')">
+              <i class="fa-solid fa-folder-open"></i> View Projects
+            </button>
+            <button class="btn btn-outline" onclick="showPage('contact')">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </button>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="quick-stats">
+            <div class="quick-stat-item">
+              <span class="quick-stat-number">2+</span>
+              <span class="quick-stat-label">Years</span>
+            </div>
+            <div class="quick-stat-item">
+              <span class="quick-stat-number">15+</span>
+              <span class="quick-stat-label">Projects</span>
+            </div>
+            <div class="quick-stat-item">
+              <span class="quick-stat-number">10+</span>
+              <span class="quick-stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000">
+          <div class="hero-avatar-wrap">
+            <div class="hero-avatar-inner">
+              <img src="https://scontent.fmnl17-6.fna.fbcdn.net/v/t39.30808-6/520229471_122164853366497565_2751045968731141401_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeHsIEakTS-0J0Th7-0SXVr-AzmHGpGYCZQDOYcakZgJlEQE0mtv12NQqjITH-ujt-mkJzYbXdn4aS240UeIZKTx&_nc_ohc=IJ4gWdofGakQ7kNvwGxpQ-7&_nc_oc=Adm6qo2lNNZMcNyh32saJeEDl4TjQS6yzBhdJUDGmc6QNL6nI89Z0lo-mul__v1bnnU&_nc_zt=23&_nc_ht=scontent.fmnl17-6.fna&_nc_gid=W5g2xBJ07H38xGQti9-q2Q&_nc_ss=8&oh=00_AfzKdIR7-XFK8N13gNiXi-OO8ubXSAHZr4TZS886A8t17Q&oe=69B9C77F" alt="Zara Embanacido">
+            </div>
+            <div class="hero-shape-decoration"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i class="fa-solid fa-arrow-down"></i>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="tech-stack-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Technologies I Work With</span>
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+        <p class="section-description">Here are the technologies and tools I use to bring ideas to life</p>
+      </div>
+
+      <!-- Tech Stack Categories -->
+      <div class="tech-categories" data-aos="fade-up" data-aos-delay="100">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="frontend">Frontend</button>
+        <button class="category-btn" data-category="backend">Backend</button>
+        <button class="category-btn" data-category="database">Database</button>
+        <button class="category-btn" data-category="tools">Tools</button>
+      </div>
+
+      <!-- Tech Stack Grid -->
+      <div class="tech-grid" id="tech-grid">
+        <!-- Frontend -->
+        <div class="tech-item" data-category="frontend" data-aos="flip-up" data-aos-delay="50">
+          <div class="tech-icon"><i class="fa-brands fa-html5"></i></div>
+          <div class="tech-info">
+            <h3>HTML5</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 95%"></div></div>
+              <span class="level-text">Expert</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="frontend" data-aos="flip-up" data-aos-delay="100">
+          <div class="tech-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <div class="tech-info">
+            <h3>CSS</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 92%"></div></div>
+              <span class="level-text">Expert</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="frontend" data-aos="flip-up" data-aos-delay="150">
+          <div class="tech-icon"><i class="fa-brands fa-js"></i></div>
+          <div class="tech-info">
+            <h3>JavaScript</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 85%"></div></div>
+              <span class="level-text">Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="frontend" data-aos="flip-up" data-aos-delay="200">
+          <div class="tech-icon"><i class="fa-brands fa-react"></i></div>
+          <div class="tech-info">
+            <h3>React</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 75%"></div></div>
+              <span class="level-text">Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="frontend" data-aos="flip-up" data-aos-delay="250">
+          <div class="tech-icon"><i class="fa-brands fa-bootstrap"></i></div>
+          <div class="tech-info">
+            <h3>MySQL</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 88%"></div></div>
+              <span class="level-text">Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="tech-item" data-category="backend" data-aos="flip-up" data-aos-delay="300">
+          <div class="tech-icon"><i class="fa-brands fa-php"></i></div>
+          <div class="tech-info">
+            <h3>PHP</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 80%"></div></div>
+              <span class="level-text">Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="backend" data-aos="flip-up" data-aos-delay="350">
+          <div class="tech-icon"><i class="fa-brands fa-node"></i></div>
+          <div class="tech-info">
+            <h3>Node.js</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 70%"></div></div>
+              <span class="level-text">Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="tech-item" data-category="database" data-aos="flip-up" data-aos-delay="400">
+          <div class="tech-icon"><i class="fa-solid fa-database"></i></div>
+          <div class="tech-info">
+            <h3>ASP.NET</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 82%"></div></div>
+              <span class="level-text">Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="database" data-aos="flip-up" data-aos-delay="450">
+          <div class="tech-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="tech-info">
+            <h3>MongoDB</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 65%"></div></div>
+              <span class="level-text">Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="tech-item" data-category="tools" data-aos="flip-up" data-aos-delay="500">
+          <div class="tech-icon"><i class="fa-brands fa-git-alt"></i></div>
+          <div class="tech-info">
+            <h3>Git</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 85%"></div></div>
+              <span class="level-text">Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="tools" data-aos="flip-up" data-aos-delay="550">
+          <div class="tech-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="tech-info">
+            <h3>VS Code</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 95%"></div></div>
+              <span class="level-text">Expert</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-item" data-category="tools" data-aos="flip-up" data-aos-delay="600">
+          <div class="tech-icon"><i class="fa-brands fa-figma"></i></div>
+          <div class="tech-info">
+            <h3>Figma</h3>
+            <div class="tech-level">
+              <div class="level-bar"><div class="level-fill" style="width: 75%"></div></div>
+              <span class="level-text">Intermediate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== ABOUT PAGE ========== -->
+<main id="about" class="page">
+  <section class="about-section">
+    <div class="container">
+      <!-- Profile Header -->
+      <div class="profile-header" data-aos="fade-up">
+        <div class="profile-image">
+          <img src="https://scontent.fmnl17-6.fna.fbcdn.net/v/t39.30808-6/520229471_122164853366497565_2751045968731141401_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeHsIEakTS-0J0Th7-0SXVr-AzmHGpGYCZQDOYcakZgJlEQE0mtv12NQqjITH-ujt-mkJzYbXdn4aS240UeIZKTx&_nc_ohc=IJ4gWdofGakQ7kNvwGxpQ-7&_nc_oc=Adm6qo2lNNZMcNyh32saJeEDl4TjQS6yzBhdJUDGmc6QNL6nI89Z0lo-mul__v1bnnU&_nc_zt=23&_nc_ht=scontent.fmnl17-6.fna&_nc_gid=W5g2xBJ07H38xGQti9-q2Q&_nc_ss=8&oh=00_AfzKdIR7-XFK8N13gNiXi-OO8ubXSAHZr4TZS886A8t17Q&oe=69B9C77F" alt="Zara Embanacido">
+        </div>
+        <div class="profile-info">
+          <h1>Zara Embanacido</h1>
+          <p class="profile-title">BSIT Student | Web Developer</p>
+          <div class="profile-badges">
+            <span class="badge"><i class="fa-solid fa-location-dot"></i> Guimba, Nueva Ecija</span>
+            <span class="badge"><i class="fa-solid fa-building"></i> OLSHCO Guimba</span>
+            <span class="badge"><i class="fa-solid fa-code"></i> 5+ Projects</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Content Grid -->
+      <div class="about-content-grid">
+        <!-- Left Column -->
+        <div class="about-left" data-aos="fade-right">
+          <div class="about-card">
+            <h2><i class="fa-solid fa-user"></i> Personal Information</h2>
+            <div class="info-list">
+              <div class="info-item"><span class="info-label">Full Name:</span><span class="info-value">Zara Embanacido</span></div>
+              <div class="info-item"><span class="info-label">Course:</span><span class="info-value">BS Information Technology</span></div>
+              <div class="info-item"><span class="info-label">School:</span><span class="info-value">OLSHCO Guimba</span></div>
+              <div class="info-item"><span class="info-label">Email:</span><span class="info-value">zaramalongembanacido@gmail.com</span></div>
+              <div class="info-item"><span class="info-label">Phone:</span><span class="info-value">09166539104</span></div>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <h2><i class="fa-solid fa-heart"></i> Interests & Hobbies</h2>
+            <div class="interests-grid">
+              <div class="interest-item"><i class="fa-solid fa-code"></i><span>Coding</span></div>
+              <div class="interest-item"><i class="fa-solid fa-gamepad"></i><span>Movies</span></div>
+              <div class="interest-item"><i class="fa-solid fa-music"></i><span>Music</span></div>
+              <div class="interest-item"><i class="fa-solid fa-camera"></i><span>Photography</span></div>
+              <div class="interest-item"><i class="fa-solid fa-chess"></i><span>Chess</span></div>
+              <div class="interest-item"><i class="fa-solid fa-book"></i><span>Reading</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="about-right" data-aos="fade-left">
+          <div class="about-card">
+            <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            <div class="timeline-vertical">
+              <div class="timeline-item">
+                <div class="timeline-year">2024 - Present</div>
+                <div class="timeline-content">
+                  <h3>BS Information Technology</h3>
+                  <p>Our Lady of Sacred Heart College of Guimba</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-year">2022 - 2024</div>
+                <div class="timeline-content">
+                  <h3>Senior High School - HUMSS</h3>
+                  <p>Galvan National High School</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+            <div class="achievements-list">
+              <div class="achievement-item"><i class="fa-solid fa-medal"></i><div><h4>Certificate of Completion in Python Essential 1</h4><p>Cisco Networking Academy</p></div></div>
+              <div class="achievement-item"><i class="fa-solid fa-certificate"></i><div><h4>Certificate of Completion in Python Essential 2</h4><p>Cisco Networking Academy</p></div></div>
+              <div class="achievement-item"><i class="fa-solid fa-certificate"></i><div><h4>Certificate of Completion in Data Analytics Essential</h4><p>Cisco Networking Academy</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== PROJECTS PAGE ========== -->
+<main id="projects" class="page">
+  <section class="projects-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-description">Here are some of my recent projects that showcase my skills and experience in web development.</p>
+      </div>
+      
+      <div class="projects-filter" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All Projects</button>
+        <button class="filter-btn" data-filter="web"><i class="fa-solid fa-globe"></i> Web Development</button>
+        <button class="filter-btn" data-filter="app"><i class="fa-solid fa-mobile-screen"></i> Mobile Apps</button>
+        <button class="filter-btn" data-filter="database"><i class="fa-solid fa-database"></i> Database</button>
+        <button class="filter-btn" data-filter="ui"><i class="fa-solid fa-paint-brush"></i> UI/UX Design</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+
+      <div class="view-more-container" data-aos="fade-up" data-aos-delay="200">
+        <button class="btn btn-outline" id="view-more-projects">
+          <i class="fa-solid fa-arrow-right"></i> View More Projects
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== CONTACT PAGE ========== -->
+<main id="contact" class="page">
+  <section class="contact-section">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Get In <span class="gradient-text">Touch</span></h2>
+      
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p>zaramalongembanacido@gmail.com</p></div>
+          <div class="contact-card"><i class="fa-solid fa-phone"></i><h3>Phone</h3><p>09166539104</p></div>
+          <div class="contact-card"><i class="fa-solid fa-location-dot"></i><h3>Location</h3><p>Guimba, Nueva Ecija</p></div>
+        </div>
+
+        <form id="contact-form" class="contact-form" data-aos="fade-left">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <input type="text" placeholder="Subject">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== IT VIDEO PAGE ========== -->
+<main id="it-video" class="page">
+  <section class="it-video-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Why IT?</span>
+        <h2 class="section-title">The World of <span class="gradient-text">Information Technology</span></h2>
+        <p class="section-description">Discover the fascinating world of IT through these videos that inspired my journey</p>
+      </div>
+
+      <div class="video-showcase" data-aos="fade-up" data-aos-delay="100">
+        <!-- Main Video Player -->
+        <div class="video-player-container">
+          <div class="video-wrapper">
+            <video id="it-video" controls poster="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            
+            <div class="video-controls-overlay">
+              <button class="video-play-pause"><i class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+
+          <div class="video-info-bar">
+            <div class="video-title"><i class="fa-solid fa-circle-info"></i><span>The Evolution of Information Technology</span></div>
+            <div class="video-duration"><i class="fa-regular fa-clock"></i><span>5:30 mins</span></div>
+          </div>
+        </div>
+
+        <!-- Video Description Cards -->
+        <div class="video-description-grid" data-aos="fade-up" data-aos-delay="200">
+          <div class="video-desc-card">
+            <div class="desc-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h4>Innovation & Technology</h4>
+            <p>Explore how IT drives innovation across industries, from AI to cloud computing.</p>
+          </div>
+
+          <div class="video-desc-card">
+            <div class="desc-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h4>Career Opportunities</h4>
+            <p>Discover the vast career paths in IT - from web development to cybersecurity.</p>
+          </div>
+
+          <div class="video-desc-card">
+            <div class="desc-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h4>Future of Tech</h4>
+            <p>Learn about emerging technologies shaping our future and how to be part of it.</p>
+          </div>
+        </div>
+
+        <!-- Video Playlist -->
+        <div class="video-playlist" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="playlist-title"><i class="fa-solid fa-list"></i> Recommended Videos</h3>
+          <div class="playlist-items">
+            <div class="playlist-item" data-video="1">
+              <div class="item-thumbnail">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=200" alt="Video thumbnail">
+                <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+              </div>
+              <div class="item-info">
+                <h4>A Day in the Life of an IT Student</h4>
+                <p><i class="fa-regular fa-clock"></i> 4:15 mins</p>
+              </div>
+            </div>
+
+            <div class="playlist-item" data-video="2">
+              <div class="item-thumbnail">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=200" alt="Video thumbnail">
+                <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+              </div>
+              <div class="item-info">
+                <h4>Top 5 Programming Languages to Learn</h4>
+                <p><i class="fa-regular fa-clock"></i> 6:30 mins</p>
+              </div>
+            </div>
+
+            <div class="playlist-item" data-video="3">
+              <div class="item-thumbnail">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=200" alt="Video thumbnail">
+                <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+              </div>
+              <div class="item-info">
+                <h4>Future of Technology 2025</h4>
+                <p><i class="fa-regular fa-clock"></i> 8:20 mins</p>
+              </div>
+            </div>
+
+            <div class="playlist-item" data-video="4">
+              <div class="item-thumbnail">
+                <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=200" alt="Video thumbnail">
+                <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+              </div>
+              <div class="item-info">
+                <h4>How to Start Your IT Career</h4>
+                <p><i class="fa-regular fa-clock"></i> 5:45 mins</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== LOGIN PAGE ========== -->
+<main id="login" class="page">
+  <div class="auth-wrapper">
+    <div class="auth-card" data-aos="zoom-in">
+      <div class="auth-header">
+        <h2>Welcome Back</h2>
+        <p>Sign in to your account</p>
+      </div>
+      <form id="login-form">
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn btn-primary">Sign In</button>
+      </form>
+      <p class="auth-footer">Don't have an account? <a onclick="showPage('register')">Register</a></p>
+    </div>
+  </div>
+</main>
+
+<!-- ========== REGISTER PAGE ========== -->
+<main id="register" class="page">
+  <div class="auth-wrapper">
+    <div class="auth-card" data-aos="zoom-in">
+      <div class="auth-header">
+        <h2>Create Account</h2>
+        <p>Join the developer community</p>
+      </div>
+      <form id="register-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="btn btn-primary">Register</button>
+      </form>
+      <p class="auth-footer">Already have an account? <a onclick="showPage('login')">Sign in</a></p>
+    </div>
+  </div>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="main-footer">
+  <div class="footer-wave">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+    </svg>
+  </div>
+
+  <div class="footer-content">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Section -->
+        <div class="footer-brand">
+          <h3>Zara<span class="accent-dot">.</span>dev</h3>
+          <p>Creating digital experiences that make a difference. Passionate about web development and continuous learning.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('home')"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="#" onclick="showPage('about')"><i class="fa-solid fa-chevron-right"></i> About Me</a></li>
+            <li><a href="#" onclick="showPage('projects')"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="#" onclick="showPage('contact')"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+            <li><a href="#" onclick="showPage('it-video')"><i class="fa-solid fa-chevron-right"></i> IT Video</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Blog</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Tutorials</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Resume</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Certificates</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Guimba, Nueva Ecija</li>
+            <li><i class="fa-solid fa-phone"></i> 09166539104</li>
+            <li><i class="fa-solid fa-envelope"></i> zaramalongembanacido@gmail.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <h4>Subscribe to Newsletter</h4>
+        <p>Get the latest updates about my projects and tech insights.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          <p>&copy; 2025 Zara Embanacido. All rights reserved.</p>
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast"></div>
+
+<!-- Back to Top Button -->
+<button id="back-to-top" class="back-to-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
